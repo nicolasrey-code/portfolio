@@ -44,7 +44,7 @@ function Intro() {
           Actuellement en 3e année de BUT Informatique à l'IUT de Gradignan, je
           veux m'investir dans un maximum de domaines. Je suis à l'aise en web
           et je suis curieux de data et cloud. Si vous êtes intéressé,
-          contactez-moi !
+          contactez-moi&nbsp;!
         </p>
         <div className="flex flex-wrap gap-3.5">
           {links.map(({ label, href }) => (

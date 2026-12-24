@@ -9,7 +9,7 @@ const projects: Project[] = [
     title: "CampusCarbone",
     category: "Projet d'études",
     description:
-      "Outil permettant aux organisations de visualiser simplement leur bilan carbone et de pouvoir mettre en place des actions futures. Nous avons créé cet outil en équipe de 5. J'ai été chargé de gérer la partie simulation en Python : l'évolution du bilan carbone sur la plage choisie par l'utilisateur avec des changements plus ou moins linéaires : taux fixe chaque année mais possibilité d'ajouter un changement brutal, une adoption progressive des actions entreprises...",
+      "Outil permettant aux organisations de visualiser simplement leur bilan carbone et de pouvoir mettre en place des actions futures. Nous avons créé cet outil en équipe de 5. J'ai été chargé de gérer la partie simulation en Python\u00a0: l'évolution du bilan carbone sur la plage choisie par l'utilisateur avec des changements plus ou moins linéaires\u00a0: taux fixe chaque année mais possibilité d'ajouter un changement brutal, une adoption progressive des actions entreprises...",
     tags: ["Python", "Flask", "React"],
     image: {
       src: campusCarbone,
@@ -57,11 +57,11 @@ const otherProjects: Project[] = [
     title: "Mise en place d'architecture Scaleway",
     category: "TP",
     description:
-      "Première partie : conception d'une architecture complète pour un client fictif qui souhaite « valoriser la donnée » et intégrer un LLM dans son application. Deuxième partie : déploiement d'un serveur MCP donnant à Mistral l'accès à une base de données cloud. Création de l'image Docker, publication sur Scaleway, déploiement du conteneur, création des accès à la base de données et utilisation du serveur MCP par Mistral. Infrastructure décrite avec Terraform.",
+      "Première partie\u00a0: conception d'une architecture complète pour un client fictif qui souhaite «\u00a0valoriser la donnée\u00a0» et intégrer un LLM dans son application. Deuxième partie\u00a0: déploiement d'un serveur MCP donnant à Mistral l'accès à une base de données cloud. Création de l'image Docker, publication sur Scaleway, déploiement du conteneur, création des accès à la base de données et utilisation du serveur MCP par Mistral. Infrastructure décrite avec Terraform.",
     tags: ["Scaleway", "Terraform", "Docker", "LLM", "MCP"],
   },
   {
-    title: "Jeu de plateau complexe : Concordia",
+    title: "Jeu de plateau complexe\u00a0: Concordia",
     category: "Projet d'études",
     description:
       "Création du jeu de plateau Concordia en Python avec une interface graphique faite avec Pygame. Récupération des assets depuis une 'Object-Relational Database' Oracle, CI de vérification des conventions PEP8, tests unitaires pour les actions possibles.",
