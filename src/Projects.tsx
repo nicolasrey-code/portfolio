@@ -23,7 +23,7 @@ const projects: Project[] = [
     title: "WordArena",
     category: "Projet personnel",
     description:
-      "Jeu web similaire à Wordle où l'on peut jouer à plusieurs dans un même salon. Il y a une partie serveur et une partie client qui tournent séparément et qui communiquent grâce aux sockets.",
+      "Jeu multijoueur inspiré de Wordle, en cours de développement. Un serveur Node.js et un client Vue.js communiquent en temps réel avec Socket.IO.",
     tags: ["Vue.js", "TypeScript", "WebSocket"],
     image: {
       src: wordArena,
